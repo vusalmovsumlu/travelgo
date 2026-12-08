@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --primary: #0D9488;
+  --primary-hover: #0F766E;
+  --secondary: #F59E0B;
+  --secondary-hover: #D97706;
+  --dark: #0F172A;
+  --background: #F8FAFC;
+  --surface: #FFFFFF;
+  --surface-elevated: #F1F5F9;
+  --foreground: #0F172A;
+  --muted: #64748B;
+  --border: #E2E8F0;
+}
+
+.dark {
+  --primary: #14B8A6;
+  --primary-hover: #0D9488;
+  --secondary: #FBBF24;
+  --secondary-hover: #F59E0B;
+  --dark: #020617;
+  --background: #0F172A;
+  --surface: #1E293B;
+  --surface-elevated: #334155;
+  --foreground: #F8FAFC;
+  --muted: #94A3B8;
+  --border: #334155;
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary: var(--secondary);
+  --color-secondary-hover: var(--secondary-hover);
+  --color-dark: var(--dark);
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+
+  --font-sans: var(--font-plus-jakarta), sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
